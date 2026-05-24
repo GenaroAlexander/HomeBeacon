@@ -52,7 +52,7 @@ The model is deliberately anti-Angi/HomeAdvisor: no bidding wars, no lead resell
 ## Local Development
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/homebeacon.git
+git clone https://github.com/GenaroAlexander/homebeacon.git
 cd homebeacon
 npm install
 npm run dev
